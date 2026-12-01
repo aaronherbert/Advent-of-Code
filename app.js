@@ -179,15 +179,24 @@
     }));
   }
 
+  // ---------------------------------------------------------------- links to the code
+  // Solution files sit next to the site, at YEAR/dayNN/<lang>/<file>, in the public repo.
+  function dayPath(view) { return view.year + "/day" + pad(view.day); }
+  function codePath(view, row) { return dayPath(view) + "/" + row.id + "/" + row.file; }
+  function githubUrl(kind, path) { return DATA.repo ? "https://github.com/" + DATA.repo + "/" + kind + "/main/" + path : null; }
+  function extLink(href, text, label) {
+    return h("a", { class: "ext", href: href, target: "_blank", rel: "noopener", "aria-label": label, text: text });
+  }
+
   // ---------------------------------------------------------------- source dialog
   var dlg = document.getElementById("source");
   function openSource(view, row) {
-    var path = view.year + "/day" + pad(view.day) + "/" + row.id + "/" + row.file;
+    var path = codePath(view, row);
     document.getElementById("source-title").textContent = row.name + " · " + view.year + " day " + view.day;
     var code = document.getElementById("source-code");
     code.textContent = "Loading…";
     var gh = document.getElementById("source-gh");
-    if (DATA.repo) { gh.href = "https://github.com/" + DATA.repo + "/blob/main/" + view.year + "/day" + pad(view.day) + "/" + row.id + "/" + row.file; gh.hidden = false; }
+    if (DATA.repo) { gh.href = githubUrl("blob", path); gh.hidden = false; }
     else gh.hidden = true;
     if (typeof dlg.showModal === "function") dlg.showModal(); else dlg.setAttribute("open", "");
     fetch(path).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); })
@@ -290,6 +299,11 @@
     var wrap = h("div");
     wrap.appendChild(h("p", { class: "crumbs" }, h("a", { href: "#/" + v.year, text: v.year }), " / Day " + v.day));
     wrap.appendChild(h("h2", { text: "Day " + v.day + (v.title ? ": " + v.title : "") }));
+    var dayLinks = h("p", { class: "daylinks" },
+      extLink("https://adventofcode.com/" + v.year + "/day/" + v.day, "Puzzle on adventofcode.com ↗", "Puzzle on adventofcode.com"));
+    if (DATA.repo) dayLinks.appendChild(extLink(githubUrl("tree", dayPath(v)), "All " + v.rows.length + " solutions on GitHub ↗",
+      "All solutions for day " + v.day + " on GitHub"));
+    wrap.appendChild(dayLinks);
 
     var answers = h("div", { class: "answers" });
     v.expected.forEach(function (e, i) {
@@ -329,7 +343,12 @@
           (r.gen_requests > 1 ? " · " + plural(r.gen_requests, "request") : "");
         return cell; } },
       { key: "gen_seconds", label: "Claude time", num: true, render: function (r) { return fmtT(r.gen_seconds); } },
-      { key: "src", label: "Code", sort: false, render: function (r) { return h("button", { class: "link", type: "button", text: "View", onclick: function () { openSource(v, r); } }); } }
+      { key: "src", label: "Code", sort: false, render: function (r) {
+        var cell = h("span", { class: "codelinks" },
+          h("button", { class: "link", type: "button", text: "View", "aria-label": "View the " + r.name + " code", onclick: function () { openSource(v, r); } }),
+          extLink(codePath(v, r), r.file, "Open " + r.name + " source file " + r.file));
+        if (DATA.repo) cell.appendChild(extLink(githubUrl("blob", codePath(v, r)), "GitHub ↗", r.name + " code on GitHub"));
+        return cell; } }
     ];
     wrap.appendChild(h("div", { class: "panel", style: "margin-top:14px" }, h("div", { class: "toolbar" }, legend()),
       table(cols, v.rows, "rank", 1)));
