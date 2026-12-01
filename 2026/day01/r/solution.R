@@ -1,0 +1,12 @@
+x <- readLines(file('stdin'))
+x <- trimws(x)
+x <- x[nzchar(x)]
+t <- table(x)
+cnt <- as.integer(t)
+ids <- as.numeric(names(t))
+o <- order(-cnt)
+p1 <- prod(ids[o[1:3]])
+o2 <- order(cnt)
+p2 <- prod(ids[o2[1:3]])
+cat(sprintf('%.0f', p1), '\n', sep='')
+cat(sprintf('%.0f', p2), '\n', sep='')

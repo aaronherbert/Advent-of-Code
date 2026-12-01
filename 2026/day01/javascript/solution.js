@@ -1,0 +1,10 @@
+const lines = require('fs').readFileSync(0, 'utf8').split('\n').map(s => s.trim()).filter(s => s.length);
+const cnt = new Map();
+for (const l of lines) cnt.set(l, (cnt.get(l) || 0) + 1);
+const arr = [...cnt.entries()];
+arr.sort((a, b) => b[1] - a[1] || (BigInt(a[0]) < BigInt(b[0]) ? -1 : 1));
+const prod = (xs) => xs.reduce((p, e) => p * BigInt(e[0]), 1n);
+const top = arr.slice(0, 3);
+const bottom = arr.slice(-3);
+console.log(prod(top).toString());
+console.log(prod(bottom).toString());
