@@ -281,7 +281,7 @@
     return list;
   }
 
-  var HOW = { verified: "Accepted by adventofcode.com", consensus: "Most languages agree", none: "No reference yet" };
+  var HOW = { verified: "Accepted by adventofcode.com", given: "Checked by hand", consensus: "Most languages agree", none: "No reference yet" };
 
   function dayPage(year, day) {
     var yd = DATA.years.filter(function (y) { return String(y.year) === String(year); })[0];
