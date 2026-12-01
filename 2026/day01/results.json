@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T14:33:38+00:00",
+  "generated_at": "2026-12-01T15:58:01+00:00",
   "languages": {
     "bash": {
       "correct": [
@@ -7,21 +7,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.0141205,
-        "user": 0.021556
+        "sys": 0.008257,
+        "user": 0.011675999999999999
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "fd4e0412828df0e3fe1bf69e824f4c42e25d6071c884bbd36d0ba70917764653",
       "stats": {
-        "cold": 0.03125123999998891,
-        "mean": 0.03122985579999522,
-        "median": 0.03030983599998649,
-        "min": 0.02966332899998747,
+        "cold": 0.01874009699997714,
+        "mean": 0.01801276620003591,
+        "median": 0.01800981800010959,
+        "min": 0.017738415000053465,
         "n": 5,
-        "stdev": 0.0024910553857733354
+        "stdev": 0.00026907961972162333
       },
       "status": "ok",
       "verdict": "correct",
@@ -31,28 +31,28 @@
       "build": {
         "log": "",
         "ok": true,
-        "seconds": 0.7629750319999857
+        "seconds": 0.12755723099996885
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.000463,
-        "user": 0.000441
+        "sys": 0.0,
+        "user": 0.0006789999999999999
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "0ed5466ed36c12e56c82526111dfdc913346a81b0dcc33e4c737a03572162057",
       "stats": {
-        "cold": 0.0015274960000226656,
-        "mean": 0.0014433839999981046,
-        "median": 0.0014410429999998087,
-        "min": 0.0014348820000122942,
+        "cold": 0.0013420610000594024,
+        "mean": 0.0013014313999747174,
+        "median": 0.0012938789999452638,
+        "min": 0.0012879099999736354,
         "n": 5,
-        "stdev": 1.0098837718194845e-05
+        "stdev": 1.5623172566362844e-05
       },
       "status": "ok",
       "verdict": "correct",
@@ -62,28 +62,28 @@
       "build": {
         "log": "",
         "ok": true,
-        "seconds": 3.8181368340000006
+        "seconds": 3.3832269189999806
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.000841,
-        "user": 0.0009165
+        "sys": 0.0005665,
+        "user": 0.000581
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "4e2d9db4055a36d4dba778fdc4878c78e0a4d2939702463d587ec420d89a6e20",
       "stats": {
-        "cold": 0.0026426480000054653,
-        "mean": 0.0025212404000001243,
-        "median": 0.0025233940000077837,
-        "min": 0.0025048999999910393,
+        "cold": 0.0024685209999688595,
+        "mean": 0.0012974952000149643,
+        "median": 0.0012966129999085751,
+        "min": 0.001288861000034558,
         "n": 5,
-        "stdev": 1.375233072157071e-05
+        "stdev": 9.353739408299935e-06
       },
       "status": "ok",
       "verdict": "correct",
@@ -91,30 +91,61 @@
     },
     "csharp": {
       "build": {
-        "log": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:05.95",
+        "log": "Build succeeded.\n    0 Warning(s)\n    0 Error(s)\n\nTime Elapsed 00:00:03.54",
         "ok": true,
-        "seconds": 9.132497075999993
+        "seconds": 4.094353093999985
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.017457,
-        "user": 0.035906999999999994
+        "sys": 0.0093195,
+        "user": 0.021936999999999998
       },
       "error": "",
-      "max_rss_mb": 27.60546875,
+      "max_rss_mb": 27.5859375,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "077f28af7adb9b35f973a28fdc91e79429d8bbe1c194774c2e05056fd586cce9",
       "stats": {
-        "cold": 0.05235222800001793,
-        "mean": 0.10468846379998809,
-        "median": 0.11261602899998024,
-        "min": 0.05536728100000232,
+        "cold": 0.03142087599997012,
+        "mean": 0.062025926999967854,
+        "median": 0.07033695199993417,
+        "min": 0.028397413999982746,
         "n": 5,
-        "stdev": 0.028393281228360462
+        "stdev": 0.02487082693328174
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "11.0.100"
+    },
+    "csharp-aot": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 13.110252290000062
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.00137,
+        "user": 0.00047
+      },
+      "error": "",
+      "max_rss_mb": 20.8125,
+      "repairs": 0,
+      "run_id": "46682200292",
+      "sha": "7a594c84c7dd27a24041c354dbe65b634fa6abfafdaa90a5cd3dccc8c6c42237",
+      "stats": {
+        "cold": 0.002486799000052997,
+        "mean": 0.0029126017999942634,
+        "median": 0.0029415139999855455,
+        "min": 0.002092554000000746,
+        "n": 5,
+        "stdev": 0.0005695521624477054
       },
       "status": "ok",
       "verdict": "correct",
@@ -124,28 +155,28 @@
       "build": {
         "log": "Generated: /home/runner/work/Advent-of-Code-Harness/Advent-of-Code-Harness/.build/2026/day01/dart/solution",
         "ok": true,
-        "seconds": 1.4898136179999995
+        "seconds": 1.079456997999955
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.011685,
-        "user": 0.004867999999999999
+        "sys": 0.008300499999999999,
+        "user": 0.0029369999999999995
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "f19dc2f0c454bd683f3a225e2dcaf3637ad23abc74cb375438d3952efb08cc92",
       "stats": {
-        "cold": 0.017656954000017322,
-        "mean": 0.017385757400001013,
-        "median": 0.017576582999993207,
-        "min": 0.016494161999986545,
+        "cold": 0.012072112000055313,
+        "mean": 0.012028089399996134,
+        "median": 0.012007773000050292,
+        "min": 0.011982799999941562,
         "n": 5,
-        "stdev": 0.0005033563547905481
+        "stdev": 6.905503148127609e-05
       },
       "status": "ok",
       "verdict": "correct",
@@ -157,21 +188,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.12973049999999997,
-        "user": 0.4463985
+        "sys": 0.08867649999999999,
+        "user": 0.278738
       },
       "error": "",
-      "max_rss_mb": 74.6796875,
+      "max_rss_mb": 74.875,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "0daf05570755875035ae02916fc85493ba9371f31616c2d785b9e4bf93f78526",
       "stats": {
-        "cold": 0.4406352219999974,
-        "mean": 0.4401043732000005,
-        "median": 0.43413831500001265,
-        "min": 0.4258219150000002,
+        "cold": 0.298838284999988,
+        "mean": 0.2713370120000036,
+        "median": 0.26828915100009,
+        "min": 0.26674381500004074,
         "n": 5,
-        "stdev": 0.020375323128927
+        "stdev": 0.004922551477683132
       },
       "status": "ok",
       "verdict": "correct",
@@ -181,59 +212,90 @@
       "build": {
         "log": "",
         "ok": true,
-        "seconds": 1.3786915260000114
+        "seconds": 3.348876314999984
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.0008129999999999999,
-        "user": 0.0016265
+        "sys": 0.0007815,
+        "user": 0.0009155
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "40a809f0508358a657da405be6e7c59d12fb68952effe9b28ab41014ab5f7f61",
       "stats": {
-        "cold": 0.014323290000021416,
-        "mean": 0.0033860379999907765,
-        "median": 0.003587168999985124,
-        "min": 0.0025426999999922373,
+        "cold": 0.007484669999939797,
+        "mean": 0.0023822570000220367,
+        "median": 0.002370086000041738,
+        "min": 0.002352318000021114,
         "n": 5,
-        "stdev": 0.0004716771980450801
+        "stdev": 3.7057895821211415e-05
       },
       "status": "ok",
       "verdict": "correct",
       "version": "GNU Fortran (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0"
     },
-    "go": {
+    "gleam": {
       "build": {
-        "log": "",
+        "log": "Resolving versions\nDownloading packages\n Downloaded 1 package in 0.05s\n      Added gleam_stdlib v1.2.0\n  Compiling gleam_stdlib\n  Compiling solution\n   Compiled in 0.53s\n   Exported solution\n\nYour Erlang shipment has been generated to /home/runner/work/Advent-of-Code-Harness/Advent-of-Code-Harness/.build/2026/day01/gleam/build/erlang-shipment.\n\nIt can be copied to a compatible server with Erlang installed and run with\none of the following scripts:\n    - entrypoint.ps1 (PowerShell script)\n    - entrypoint.sh (POSIX Shell script)",
         "ok": true,
-        "seconds": 10.978606137000014
+        "seconds": 0.8658691960000624
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.002104,
+        "sys": 0.06176999999999999,
+        "user": 0.14437
+      },
+      "error": "",
+      "max_rss_mb": 59.92578125,
+      "repairs": 0,
+      "run_id": "46682200292",
+      "sha": "66b01cab238e424658eb323f1ed6a237a5f6e0ea4a331b820908b43e1be8d36c",
+      "stats": {
+        "cold": 1.1515280710000297,
+        "mean": 1.1534843833999957,
+        "median": 1.1538393669999323,
+        "min": 1.1475006750000603,
+        "n": 5,
+        "stdev": 0.0036536124920367127
+      },
+      "status": "ok",
+      "verdict": "correct",
+      "version": "gleam 1.19.2"
+    },
+    "go": {
+      "build": {
+        "log": "",
+        "ok": true,
+        "seconds": 8.619640583999967
+      },
+      "correct": [
+        true,
+        true
+      ],
+      "cpu": {
+        "sys": 0.0012715,
         "user": 0.0
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "4e184d40bb3e5262c3aadca03e168454a377c949a1c8ee95529fb354ee13a882",
       "stats": {
-        "cold": 0.0027218759999811937,
-        "mean": 0.002648318000007066,
-        "median": 0.002535286000011183,
-        "min": 0.002488537999994378,
+        "cold": 0.0025564970000004905,
+        "mean": 0.0015151549999927738,
+        "median": 0.0012944960000140782,
+        "min": 0.0012864589999708187,
         "n": 5,
-        "stdev": 0.0002704573987042902
+        "stdev": 0.0004998443341283119
       },
       "status": "ok",
       "verdict": "correct",
@@ -243,28 +305,28 @@
       "build": {
         "log": "[1 of 2] Compiling Main             ( solution.hs, obj/Main.o )\n[2 of 2] Linking solution",
         "ok": true,
-        "seconds": 10.873253376000008
+        "seconds": 22.532774768999957
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.005398999999999999,
-        "user": 0.0041075
+        "sys": 0.0035475000000000003,
+        "user": 0.002048
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "87e1ef0c3bb10aba4405439e37b984037ef438215a6b96b46a9761b66c8ab451",
       "stats": {
-        "cold": 0.011242985999984967,
-        "mean": 0.01264840519999666,
-        "median": 0.012018447000002652,
-        "min": 0.011246839999984104,
+        "cold": 0.009344502999965698,
+        "mean": 0.008853975199986052,
+        "median": 0.009045335999985582,
+        "min": 0.007486803999995573,
         "n": 5,
-        "stdev": 0.002095355358822464
+        "stdev": 0.0011350514225960183
       },
       "status": "ok",
       "verdict": "correct",
@@ -274,28 +336,28 @@
       "build": {
         "log": "",
         "ok": true,
-        "seconds": 0.93572893999999
+        "seconds": 1.7376266850000093
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.026500499999999996,
-        "user": 0.05483299999999999
+        "sys": 0.020429999999999997,
+        "user": 0.034631499999999996
       },
       "error": "",
-      "max_rss_mb": 40.078125,
+      "max_rss_mb": 40.33203125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "7b8f30c9ed8891b8a1d80517201b379b8b237624694a2a174d2741319093394f",
       "stats": {
-        "cold": 0.09182408600000258,
-        "mean": 0.09618707039999777,
-        "median": 0.09889913500001057,
-        "min": 0.08182974700000045,
+        "cold": 0.07131224700003713,
+        "mean": 0.0657827083999564,
+        "median": 0.06641127299997152,
+        "min": 0.05839969499993458,
         "n": 5,
-        "stdev": 0.008606744138770451
+        "stdev": 0.006522792028329299
       },
       "status": "ok",
       "verdict": "correct",
@@ -307,21 +369,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.012022499999999998,
-        "user": 0.020816
+        "sys": 0.008313999999999998,
+        "user": 0.013079999999999998
       },
       "error": "",
-      "max_rss_mb": 46.953125,
+      "max_rss_mb": 45.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "c23b6afb1142a9c64ef55f5c5a207036c3c5bdcec89f85e374376324342d0965",
       "stats": {
-        "cold": 0.034304672000018854,
-        "mean": 0.031292812799995316,
-        "median": 0.03097029599999246,
-        "min": 0.030254001999992397,
+        "cold": 0.019580301000019062,
+        "mean": 0.021839244599982523,
+        "median": 0.02183876800006601,
+        "min": 0.019765779999943334,
         "n": 5,
-        "stdev": 0.0011526884817701763
+        "stdev": 0.001660073046261488
       },
       "status": "ok",
       "verdict": "correct",
@@ -333,21 +395,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.09558049999999998,
-        "user": 0.46387849999999997
+        "sys": 0.0721485,
+        "user": 0.25690999999999997
       },
       "error": "",
-      "max_rss_mb": 235.2109375,
+      "max_rss_mb": 225.34765625,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "4cb91ec5879728abe114abb1534fbe4394e1c4030f24f6cc332a79bebf47c499",
       "stats": {
-        "cold": 1.116421315999986,
-        "mean": 0.5528527087999976,
-        "median": 0.5531693940000082,
-        "min": 0.5489938849999874,
+        "cold": 1.0261736759999849,
+        "mean": 0.3303252796000379,
+        "median": 0.33051586600004157,
+        "min": 0.32050390699998843,
         "n": 5,
-        "stdev": 0.003807429894743295
+        "stdev": 0.007838858882601678
       },
       "status": "ok",
       "verdict": "correct",
@@ -357,28 +419,28 @@
       "build": {
         "log": "",
         "ok": true,
-        "seconds": 6.311967065999994
+        "seconds": 4.351005622999992
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.035898,
-        "user": 0.139984
+        "sys": 0.022681,
+        "user": 0.08868899999999999
       },
       "error": "",
-      "max_rss_mb": 49.62890625,
+      "max_rss_mb": 49.37109375,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "98c022c27989cdf7ca75bbec9cd84828a843719fe649a73ee4d39a207c283c33",
       "stats": {
-        "cold": 0.15231843399999434,
-        "mean": 0.1579538502000048,
-        "median": 0.1560573360000035,
-        "min": 0.15199223399997663,
+        "cold": 0.10328771599995434,
+        "mean": 0.10387311379995481,
+        "median": 0.10262602399996013,
+        "min": 0.097928968999895,
         "n": 5,
-        "stdev": 0.004849128229344918
+        "stdev": 0.0057653652356295625
       },
       "status": "ok",
       "verdict": "correct",
@@ -390,21 +452,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.00131,
-        "user": 0.0017185
+        "sys": 0.0007055,
+        "user": 0.0007055
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "7a4e92b33708bb9d20635cfa697c0faeecae100ffeabc0e91120ca79c39ccb81",
       "stats": {
-        "cold": 0.00265322699999615,
-        "mean": 0.004287735400004067,
-        "median": 0.0038275900000144247,
-        "min": 0.0036540749999858235,
+        "cold": 0.0024755209999511862,
+        "mean": 0.002426504600020962,
+        "median": 0.0024285719999852518,
+        "min": 0.0024058980000063457,
         "n": 5,
-        "stdev": 0.0007213274728949866
+        "stdev": 1.1988821614478053e-05
       },
       "status": "ok",
       "verdict": "correct",
@@ -414,28 +476,28 @@
       "build": {
         "log": "",
         "ok": true,
-        "seconds": 0.1277106109999977
+        "seconds": 0.10940277199995307
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.0013035,
-        "user": 0.0004115
+        "sys": 0.0012335,
+        "user": 0.0
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "65190f461eb616cf6d1247e4289b539043dfd6332c07981c166e621a905052d9",
       "stats": {
-        "cold": 0.0026579759999947328,
-        "mean": 0.002526152599989473,
-        "median": 0.002525276999989501,
-        "min": 0.0025164699999891127,
+        "cold": 0.00256292200003827,
+        "mean": 0.0023886910000101126,
+        "median": 0.002376575000084813,
+        "min": 0.002360310999961257,
         "n": 5,
-        "stdev": 8.115616567883537e-06
+        "stdev": 3.38846240446094e-05
       },
       "status": "ok",
       "verdict": "correct",
@@ -447,21 +509,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.0019159999999999997,
-        "user": 0.0038319999999999995
+        "sys": 0.0010819999999999998,
+        "user": 0.002615
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "ffa57a4dd19baa95b1afd166a8b1d6bccec42655bb05df4363034b80538a9d78",
       "stats": {
-        "cold": 0.006932564999999613,
-        "mean": 0.006945230999991736,
-        "median": 0.006944787999998425,
-        "min": 0.006935239999990017,
+        "cold": 0.00462270500008799,
+        "mean": 0.004587604999983341,
+        "median": 0.0045924510000077134,
+        "min": 0.004559280999956172,
         "n": 5,
-        "stdev": 7.112630670068379e-06
+        "stdev": 1.9192022868708946e-05
       },
       "status": "ok",
       "verdict": "correct",
@@ -473,21 +535,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.024044499999999996,
-        "user": 0.020704999999999998
+        "sys": 0.0187215,
+        "user": 0.014263499999999998
       },
       "error": "",
-      "max_rss_mb": 47.578125,
+      "max_rss_mb": 47.50390625,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "3ffdb17e82064a88ba3a3175d877edbd4080bf290e95b5f02c174a4bcb81488f",
       "stats": {
-        "cold": 0.05669184900000346,
-        "mean": 0.04516913360000672,
-        "median": 0.0449835940000014,
-        "min": 0.04486397900001293,
+        "cold": 0.03679510599999958,
+        "mean": 0.033696156600012725,
+        "median": 0.03360105799993107,
+        "min": 0.03257735900001535,
         "n": 5,
-        "stdev": 0.0005194507902860234
+        "stdev": 0.000891759554628032
       },
       "status": "ok",
       "verdict": "correct",
@@ -499,21 +561,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.003012,
-        "user": 0.011647000000000001
+        "sys": 0.003347,
+        "user": 0.0058255
       },
       "error": "",
-      "max_rss_mb": 20.5546875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "183d11447dce2dd2e6b0dfbd55c3cd433e0c72887f8b032c9ae27be5849519eb",
       "stats": {
-        "cold": 0.01672021999999629,
-        "mean": 0.0156813274000001,
-        "median": 0.01563772899999094,
-        "min": 0.01562922300001901,
+        "cold": 0.009954999999990832,
+        "mean": 0.009923455199964338,
+        "median": 0.009927399000048354,
+        "min": 0.009905076999984885,
         "n": 5,
-        "stdev": 8.983191801832487e-05
+        "stdev": 1.2085187950960483e-05
       },
       "status": "ok",
       "verdict": "correct",
@@ -525,21 +587,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.042786,
-        "user": 0.1048605
+        "sys": 0.0279565,
+        "user": 0.06528149999999999
       },
       "error": "",
-      "max_rss_mb": 53.109375,
+      "max_rss_mb": 52.9140625,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "b33eebb95b5917a97ad4daeb0ef725b15172eaa3963dec198aeb4a1f819ec400",
       "stats": {
-        "cold": 0.17986674200000152,
-        "mean": 0.14726624579999453,
-        "median": 0.14828810099999146,
-        "min": 0.14320542400000136,
+        "cold": 0.13864855999997872,
+        "mean": 0.09135902059999808,
+        "median": 0.09011762600005113,
+        "min": 0.08867891199997757,
         "n": 5,
-        "stdev": 0.0037395050419776333
+        "stdev": 0.002616407565879459
       },
       "status": "ok",
       "verdict": "correct",
@@ -551,21 +613,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.023444,
-        "user": 0.047533
+        "sys": 0.019777499999999996,
+        "user": 0.023185499999999998
       },
       "error": "",
-      "max_rss_mb": 30.77734375,
+      "max_rss_mb": 30.8671875,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "f714b83a81c27dc29ce333ef107d8e7751de4274cadf6334f26adc2afb0ac4be",
       "stats": {
-        "cold": 0.30081580799998164,
-        "mean": 0.07049974220000763,
-        "median": 0.06994899100001817,
-        "min": 0.0698340650000091,
+        "cold": 0.41326454200009266,
+        "mean": 0.04316936459997578,
+        "median": 0.04337876299996424,
+        "min": 0.042276898999944024,
         "n": 5,
-        "stdev": 0.0008944492902308359
+        "stdev": 0.0004994487909573443
       },
       "status": "ok",
       "verdict": "correct",
@@ -575,28 +637,28 @@
       "build": {
         "log": "",
         "ok": true,
-        "seconds": 7.379503373999995
+        "seconds": 19.03281340600006
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.0008835,
-        "user": 0.0
+        "sys": 0.0003345,
+        "user": 0.0003255
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "e7d55d44b4e95897aff764d851eee4ede31f97693203410cb17cddbaa594ba49",
       "stats": {
-        "cold": 0.0015631029999951807,
-        "mean": 0.0014447284000027594,
-        "median": 0.0014447499999903357,
-        "min": 0.001438618999998198,
+        "cold": 0.0014669060000187528,
+        "mean": 0.001288757599991186,
+        "median": 0.0012892620000002353,
+        "min": 0.0012584569999489759,
         "n": 5,
-        "stdev": 6.7382651920255705e-06
+        "stdev": 1.9007286128705462e-05
       },
       "status": "ok",
       "verdict": "correct",
@@ -604,30 +666,30 @@
     },
     "scala": {
       "build": {
-        "log": "…1.maven.org/maven2/org/scala-lang/scala3-sbt-bridge/3.10.1/scala3-sbt-bridge-3.10.1.jar\nDownloading https://repo1.maven.org/maven2/org/jline/jline-native/4.4.8/jline-native-4.4.8.jar\nDownloaded https://repo1.maven.org/maven2/org/jline/jline-terminal/4.4.8/jline-terminal-4.4.8.jar\nDownloading https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar\nDownloaded https://repo1.maven.org/maven2/org/jline/jline-reader/4.4.8/jline-reader-4.4.8.jar\nDownloaded https://repo1.maven.org/maven2/org/jline/jline-native/4.4.8/jline-native-4.4.8.jar\nDownloaded https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar\nDownloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-repl_3/3.10.1/scala3-repl_3-3.10.1.jar\nDownloaded https://repo1.maven.org/maven2/org/jline/jline-terminal-jni/4.4.8/jline-terminal-jni-4.4.8.jar\nDownloaded https://repo1.maven.org/maven2/io/get-coursier/interface/1.0.29-M4/interface-1.0.29-M4.jar\n\u001b[90mCompiling project (Scala 3.10.1, JVM (21))\u001b[0m\n\u001b[90mCompiled project (Scala 3.10.1, JVM (21))\u001b[0m\nWrote /home/runner/work/Advent-of-Code-Harness/Advent-of-Code-Harness/.build/2026/day01/scala/solution.jar, run it with\n  ./solution.jar",
+        "log": "…scala-lang/scala3-directives-parser_3/3.10.1/scala3-directives-parser_3-3.10.1.jar\nDownloading https://repo1.maven.org/maven2/org/jline/jline-native/4.4.8/jline-native-4.4.8.jar\nDownloaded https://repo1.maven.org/maven2/org/jline/jline-reader/4.4.8/jline-reader-4.4.8.jar\nDownloading https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar\nDownloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-sbt-bridge/3.10.1/scala3-sbt-bridge-3.10.1.jar\nDownloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-repl_3/3.10.1/scala3-repl_3-3.10.1.jar\nDownloaded https://repo1.maven.org/maven2/org/jline/jline-terminal/4.4.8/jline-terminal-4.4.8.jar\nDownloaded https://repo1.maven.org/maven2/org/jline/jline-native/4.4.8/jline-native-4.4.8.jar\nDownloaded https://repo1.maven.org/maven2/org/slf4j/slf4j-api/1.7.36/slf4j-api-1.7.36.jar\nDownloaded https://repo1.maven.org/maven2/io/get-coursier/interface/1.0.29-M4/interface-1.0.29-M4.jar\n\u001b[90mCompiling project (Scala 3.10.1, JVM (21))\u001b[0m\n\u001b[90mCompiled project (Scala 3.10.1, JVM (21))\u001b[0m\nWrote /home/runner/work/Advent-of-Code-Harness/Advent-of-Code-Harness/.build/2026/day01/scala/solution.jar, run it with\n  ./solution.jar",
         "ok": true,
-        "seconds": 20.162412268000026
+        "seconds": 46.88698402600005
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.05341649999999999,
-        "user": 0.4191215
+        "sys": 0.032916,
+        "user": 0.2508565
       },
       "error": "",
-      "max_rss_mb": 57.31640625,
+      "max_rss_mb": 56.8203125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "d22c23cf17296adc89265f357908dbf3ea05c036d6a6736d1f1755c2db8fa0d8",
       "stats": {
-        "cold": 0.35159871299998713,
-        "mean": 0.3595091212,
-        "median": 0.34981922599999393,
-        "min": 0.3386637670000141,
+        "cold": 0.20680766700002096,
+        "mean": 0.2149187571999846,
+        "median": 0.21437156399997548,
+        "min": 0.20357789299998785,
         "n": 5,
-        "stdev": 0.029176874495924925
+        "stdev": 0.010030820492267346
       },
       "status": "ok",
       "verdict": "correct",
@@ -637,28 +699,28 @@
       "build": {
         "log": "",
         "ok": true,
-        "seconds": 2.7853355350000015
+        "seconds": 2.023834459999989
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.00257,
-        "user": 0.005638
+        "sys": 0.0018744999999999999,
+        "user": 0.003574
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "ab32ccfda0374b7f3482acb740cdce675afed367b69af5527a8c2d5da716fb59",
       "stats": {
-        "cold": 0.010226846000023215,
-        "mean": 0.009017312400004585,
-        "median": 0.009006042999999408,
-        "min": 0.008998289000004434,
+        "cold": 0.00787803800005804,
+        "mean": 0.005589165399965168,
+        "median": 0.005588990999967791,
+        "min": 0.005551084999979139,
         "n": 5,
-        "stdev": 2.947343450401963e-05
+        "stdev": 3.349734849352456e-05
       },
       "status": "ok",
       "verdict": "correct",
@@ -670,21 +732,21 @@
         true
       ],
       "cpu": {
-        "sys": 0.030752999999999996,
-        "user": 0.08282
+        "sys": 0.019505500000000002,
+        "user": 0.0492045
       },
       "error": "",
-      "max_rss_mb": 67.3671875,
+      "max_rss_mb": 66.203125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "2efc0cb1c8ce218afde1187b754b32c4c497c3dea3966dd74a3320dfe02aa402",
       "stats": {
-        "cold": 0.09886184500001605,
-        "mean": 0.121418144200004,
-        "median": 0.11777461700000913,
-        "min": 0.09949485100000288,
+        "cold": 0.07295025899998109,
+        "mean": 0.06969985219998306,
+        "median": 0.0707277179999437,
+        "min": 0.06488419200002227,
         "n": 5,
-        "stdev": 0.018856579807074215
+        "stdev": 0.0034243304374721767
       },
       "status": "ok",
       "verdict": "correct",
@@ -694,28 +756,28 @@
       "build": {
         "log": "",
         "ok": true,
-        "seconds": 8.058143661000003
+        "seconds": 4.257402224000089
       },
       "correct": [
         true,
         true
       ],
       "cpu": {
-        "sys": 0.0005139999999999999,
-        "user": 0.0
+        "sys": 0.0,
+        "user": 0.000317
       },
       "error": "",
-      "max_rss_mb": 20.6796875,
+      "max_rss_mb": 20.8125,
       "repairs": 0,
-      "run_id": "46668025107",
+      "run_id": "46682200292",
       "sha": "475ac29ea499f4db6ebc20f5e0d42f24041ec53f83f1079026eb0641bf3b6604",
       "stats": {
-        "cold": 0.001736106999999265,
-        "mean": 0.0018125320000081046,
-        "median": 0.0018378180000127031,
-        "min": 0.001696041000002424,
+        "cold": 0.0014671760000055656,
+        "mean": 0.0012863556000183962,
+        "median": 0.0012821510000549097,
+        "min": 0.0012731179999718734,
         "n": 5,
-        "stdev": 6.526967959441594e-05
+        "stdev": 1.5137365687365872e-05
       },
       "status": "ok",
       "verdict": "correct",
@@ -725,9 +787,9 @@
   "runner": {
     "ci": true,
     "cores": 2,
-    "cpu": "AMD EPYC 7763 64-Core Processor",
+    "cpu": "AMD EPYC 9V45 96-Core Processor",
     "os": "Linux-7.0.0-1020-azure-x86_64-with-glibc2.39",
     "python": "3.12.16",
-    "run_id": "46668025107"
+    "run_id": "46682200292"
   }
 }
