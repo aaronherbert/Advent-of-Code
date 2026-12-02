@@ -1,0 +1,230 @@
+{
+  "accepted_parts": 2,
+  "checked_at": "2026-12-02T06:01:34+00:00",
+  "day": 2,
+  "generated_at": "2026-12-02T05:50:09+00:00",
+  "generation": {
+    "bash": {
+      "cache_creation_tokens": 5008,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 956,
+      "requests": 2,
+      "seconds": 9.687
+    },
+    "c": {
+      "cache_creation_tokens": 4961,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1128,
+      "requests": 2,
+      "seconds": 10.879
+    },
+    "cpp": {
+      "cache_creation_tokens": 4908,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 926,
+      "requests": 2,
+      "seconds": 9.428
+    },
+    "csharp": {
+      "cache_creation_tokens": 4925,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 861,
+      "requests": 2,
+      "seconds": 9.09
+    },
+    "csharp-aot": {
+      "cache_creation_tokens": 5054,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 989,
+      "requests": 2,
+      "seconds": 10.244
+    },
+    "dart": {
+      "cache_creation_tokens": 4912,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 991,
+      "requests": 2,
+      "seconds": 9.151
+    },
+    "elixir": {
+      "cache_creation_tokens": 5008,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1223,
+      "requests": 2,
+      "seconds": 11.511
+    },
+    "fortran": {
+      "cache_creation_tokens": 4974,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1224,
+      "requests": 2,
+      "seconds": 11.64
+    },
+    "gleam": {
+      "cache_creation_tokens": 5286,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1814,
+      "requests": 2,
+      "seconds": 14.884
+    },
+    "go": {
+      "cache_creation_tokens": 4836,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 956,
+      "requests": 2,
+      "seconds": 9.019
+    },
+    "haskell": {
+      "cache_creation_tokens": 4979,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1316,
+      "requests": 2,
+      "seconds": 12.806
+    },
+    "java": {
+      "cache_creation_tokens": 4863,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1028,
+      "requests": 2,
+      "seconds": 10.082
+    },
+    "javascript": {
+      "cache_creation_tokens": 4833,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 945,
+      "requests": 2,
+      "seconds": 11.662
+    },
+    "julia": {
+      "cache_creation_tokens": 4867,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 848,
+      "requests": 2,
+      "seconds": 8.798
+    },
+    "kotlin": {
+      "cache_creation_tokens": 4935,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 785,
+      "requests": 2,
+      "seconds": 8.812
+    },
+    "lua": {
+      "cache_creation_tokens": 4869,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 893,
+      "requests": 2,
+      "seconds": 8.714
+    },
+    "ocaml": {
+      "cache_creation_tokens": 4884,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1357,
+      "requests": 2,
+      "seconds": 11.859
+    },
+    "perl": {
+      "cache_creation_tokens": 4825,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 944,
+      "requests": 2,
+      "seconds": 8.969
+    },
+    "php": {
+      "cache_creation_tokens": 4885,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 953,
+      "requests": 2,
+      "seconds": 9.23
+    },
+    "python": {
+      "cache_creation_tokens": 4840,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1138,
+      "requests": 2,
+      "seconds": 13.228
+    },
+    "r": {
+      "cache_creation_tokens": 4931,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1367,
+      "requests": 2,
+      "seconds": 14.358
+    },
+    "ruby": {
+      "cache_creation_tokens": 4852,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 687,
+      "requests": 2,
+      "seconds": 8.068
+    },
+    "rust": {
+      "cache_creation_tokens": 4883,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1006,
+      "requests": 2,
+      "seconds": 9.721
+    },
+    "scala": {
+      "cache_creation_tokens": 4934,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 895,
+      "requests": 2,
+      "seconds": 10.375
+    },
+    "swift": {
+      "cache_creation_tokens": 4951,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 868,
+      "requests": 2,
+      "seconds": 9.487
+    },
+    "typescript": {
+      "cache_creation_tokens": 5060,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 840,
+      "requests": 2,
+      "seconds": 9.757
+    },
+    "zig": {
+      "cache_creation_tokens": 4903,
+      "cache_read_tokens": 0,
+      "input_tokens": 4,
+      "output_tokens": 1233,
+      "requests": 2,
+      "seconds": 10.798
+    }
+  },
+  "model": "claude-sonnet-5-5",
+  "parts": 2,
+  "parts_generated": 2,
+  "published_at": "2026-12-02T06:03:42+00:00",
+  "title": "Fulminating Farmland",
+  "year": 2026
+}
